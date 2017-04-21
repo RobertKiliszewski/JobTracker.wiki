@@ -1,3 +1,1 @@
-Welcome to the JobTracker wiki!
-
-In this wiki I will document my project regarding its technologies, uses, ways to improve.
+1. [Technologies](https://github.com/RobertKiliszewski/JobTracker/wiki/Technologies)

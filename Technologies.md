@@ -6,4 +6,4 @@ Java is one of the oldest languages in computer Programming Languages that is co
 ***
 # MySQL
 
-MySQL Developed by a Swedish company, MySQL AB, founded by David Axmark, Allan Larsson and Michael "Monty" Widenius.Original development of MySQL by Widenius and Axmark began in 1994. The first version of MySQL appeared on 23 May 1995 and now is an open-source relational database management system (RDBMS). Its name is a combination of "My", the name of co-founder Michael Widenius' daughter,[8] and "SQL", the abbreviation for Structured Query Language. 
+MySQL Developed by a Swedish company, MySQL AB, founded by David Axmark, Allan Larsson and Michael "Monty" Widenius.Original development of MySQL by Widenius and Axmark began in 1994. The first version of MySQL appeared on 23 May 1995 and now is an open-source relational database management system (RDBMS). Its name is a combination of "My", the name of co-founder Michael Widenius' daughter, and "SQL", the abbreviation for Structured Query Language. 

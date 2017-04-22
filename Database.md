@@ -13,4 +13,4 @@ The reason for MySQL being my database of choice is because it is a very powerfu
 ***
 ## How did I design it?
 I used [DbDesigner.net](https://dbdesigner.net/) which is a powerful tool allowing the user to create a database without having to write the code themselves, instead they can use drag and drop options and selection to create their database.
-![](C:\Users\Robert\Desktop\Screenshot_2)
+![](http://prntscr.com/ezcv7i)

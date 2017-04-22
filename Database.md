@@ -37,14 +37,13 @@ CREATE TABLE Earnings (
 	PRIMARY KEY (id)     
 );     
 
-CREATE TABLE Hours (
-	id INT NOT NULL AUTO_INCREMENT,
-	date_worked INT NOT NULL,
-	earned FLOAT NOT NULL,
-	user_ID INT NOT NULL,
-	PRIMARY KEY (id)
+CREATE TABLE Hours (     
+	id INT NOT NULL AUTO_INCREMENT,     
+	date_worked INT NOT NULL,     
+	earned FLOAT NOT NULL,     
+	user_ID INT NOT NULL,     
+	PRIMARY KEY (id)     
 );
 
-
-ALTER TABLE Earnings ADD CONSTRAINT Shifts_fk0 FOREIGN KEY (user_ID) REFERENCES Users(id);
-ALTER TABLE Earnings ADD CONSTRAINT Shifts_fk1 FOREIGN KEY (user_ID) REFERENCES Users(id);
+ALTER TABLE Earnings ADD CONSTRAINT Shifts_fk0 FOREIGN KEY (user_ID) REFERENCES Users(id);     
+ALTER TABLE Earnings ADD CONSTRAINT Shifts_fk1 FOREIGN KEY (user_ID) REFERENCES Users(id);     

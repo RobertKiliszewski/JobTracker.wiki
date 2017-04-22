@@ -23,7 +23,7 @@ _mysql> show tables;_
 > +----------------+   
 > | Tables_in_mydb |   
 > +----------------+   
-> | earnings            |   
+> | earnings     ``````  |   
 > | hours          |   
 > | users          |    
 > +----------------+   
@@ -45,12 +45,12 @@ _mysql> describe earnings;_
 Shows what variables are in said table.
 
 _mysql> select * from earnings;_      
-> +----+---------+----------+---------+      
-> | id | week_no | earnings | user_ID |      
-> +----+---------+----------+---------+      
-> |  1 |       1 |       -2 |       1 |      
-> |  2 |       2 |      -20 |       1 |      
-> +----+---------+----------+---------+      
+> `+----+---------+----------+---------+      `
+`> | id | week_no | earnings | user_ID |      `
+`> +----+---------+----------+---------+      `
+`> |  1 |       1 |       -2 |       1 |      `
+`> |  2 |       2 |      -20 |       1 |      `
+`> +----+---------+----------+---------+      `
 2 rows in set (0.00 sec)
 
 Returns the values inside the earnings table.

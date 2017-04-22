@@ -20,10 +20,10 @@ In order to be able to use MySQL on a machine the user must install [Wamp64](htt
 _mysql> use databasename;_ This command allows the user to use the database they have created and will allow them to access data inside the database.
 
 _mysql> show tables;_     
-> +----------------+   
-> | Tables_in_mydb |   
-> +----------------+   
-> | earnings     ``````  |   
+> "+----------------+"   
+> " | Tables_in_mydb |"   
+> " +----------------+  "  
+> " | earnings       |   " 
 > | hours          |   
 > | users          |    
 > +----------------+   
@@ -45,12 +45,12 @@ _mysql> describe earnings;_
 Shows what variables are in said table.
 
 _mysql> select * from earnings;_      
-> `+----+---------+----------+---------+      `
-`> | id | week_no | earnings | user_ID |      `
-`> +----+---------+----------+---------+      `
-`> |  1 |       1 |       -2 |       1 |      `
-`> |  2 |       2 |      -20 |       1 |      `
-`> +----+---------+----------+---------+      `
+> +----+---------+----------+---------+      `
+> | id | week_no | earnings | user_ID |      `
+> +----+---------+----------+---------+      `
+> |  1 |       1 |       -2 |       1 |      `
+> |  2 |       2 |      -20 |       1 |      `
+> +----+---------+----------+---------+      `
 2 rows in set (0.00 sec)
 
 Returns the values inside the earnings table.

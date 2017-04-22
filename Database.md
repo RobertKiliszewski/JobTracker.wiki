@@ -7,3 +7,9 @@
 * MySQL is Oracle-owned instead of community driven.
 * Big names are jumping ship.
 * MySQL is much heavier than other databases.
+***
+## Why MySQL?
+The reason for MySQL being my database of choice is because it is a very powerful database to use connected through JDBC driver. MySQL is a relatively easy database to use and is very user friendly.
+
+
+

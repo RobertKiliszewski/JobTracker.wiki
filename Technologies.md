@@ -23,7 +23,7 @@ _mysql> show tables;_
 > +----------------+   
 > | Tables_in_mydb |   
 > +----------------+   
-> | earnings       |   
+> | earnings            |   
 > | hours          |   
 > | users          |    
 > +----------------+   

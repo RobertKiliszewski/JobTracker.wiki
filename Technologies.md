@@ -31,26 +31,26 @@ _mysql> show tables;_
 
 Returns all available tables inside the database.
 
-_mysql> describe earnings;_
-+----------+---------+------+-----+---------+----------------+
-| Field    | Type    | Null | Key | Default | Extra          |
-+----------+---------+------+-----+---------+----------------+
-| id       | int(11) | NO   | PRI | NULL    | auto_increment |
-| week_no  | int(11) | NO   |     | NULL    |                |
-| earnings | float   | NO   |     | NULL    |                |
-| user_ID  | int(11) | NO   | MUL | NULL    |                |
-+----------+---------+------+-----+---------+----------------+
+_mysql> describe earnings;_      
+> +----------+---------+------+-----+---------+----------------+      
+> | Field    | Type    | Null | Key | Default | Extra          |      
+> +----------+---------+------+-----+---------+----------------+      
+> | id       | int(11) | NO   | PRI | NULL    | auto_increment |      
+> | week_no  | int(11) | NO   |     | NULL    |                |      
+> | earnings | float   | NO   |     | NULL    |                |      
+> | user_ID  | int(11) | NO   | MUL | NULL    |                |      
+> +----------+---------+------+-----+---------+----------------+      
 4 rows in set (0.00 sec)
 
 Shows what variables are in said table.
 
-_mysql> select * from earnings;_
-+----+---------+----------+---------+
-| id | week_no | earnings | user_ID |
-+----+---------+----------+---------+
-|  1 |       1 |       -2 |       1 |
-|  2 |       2 |      -20 |       1 |
-+----+---------+----------+---------+
+_mysql> select * from earnings;_      
+> +----+---------+----------+---------+      
+> | id | week_no | earnings | user_ID |      
+> +----+---------+----------+---------+      
+> |  1 |       1 |       -2 |       1 |      
+> |  2 |       2 |      -20 |       1 |      
+> +----+---------+----------+---------+      
 2 rows in set (0.00 sec)
 
 Returns the values inside the earnings table.

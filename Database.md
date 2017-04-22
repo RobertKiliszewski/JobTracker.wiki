@@ -19,23 +19,23 @@ create database myDB;
 
 use myDB;
 
-CREATE TABLE Users (
-	id INT NOT NULL AUTO_INCREMENT,
-	work_place varchar(128) NOT NULL,
-	username varchar(128) NOT NULL,
-	password varchar(20) NOT NULL,
-	name varchar(20) NOT NULL,
-	surname varchar(20) NOT NULL,
-	PRIMARY KEY (id)
-);
-
-CREATE TABLE Earnings (
-	id INT NOT NULL AUTO_INCREMENT,
-	week_no INT NOT NULL,
-	earnings FLOAT NOT NULL,
-	user_ID INT NOT NULL,
-	PRIMARY KEY (id)
-);
+CREATE TABLE Users (     
+	id INT NOT NULL AUTO_INCREMENT,          
+	work_place varchar(128) NOT NULL,     
+	username varchar(128) NOT NULL,     
+	password varchar(20) NOT NULL,     
+	name varchar(20) NOT NULL,     
+	surname varchar(20) NOT NULL,     
+	PRIMARY KEY (id)     
+);     
+     
+CREATE TABLE Earnings (     
+	id INT NOT NULL AUTO_INCREMENT,     
+	week_no INT NOT NULL,     
+	earnings FLOAT NOT NULL,     
+	user_ID INT NOT NULL,     
+	PRIMARY KEY (id)     
+);     
 
 CREATE TABLE Hours (
 	id INT NOT NULL AUTO_INCREMENT,

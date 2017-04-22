@@ -22,10 +22,10 @@ _mysql> use databasename;_ This command allows the user to use the database they
 _mysql> show tables;_          
 Returns all available tables inside the database.
 
-_mysql> describe earnings;_         
+_mysql> describe tablename;_         
 Shows what variables are in said table.
 
-_mysql> select * from earnings;_         
+_mysql> select * from tablename;_         
 Returns the values inside the earnings table.
 
 

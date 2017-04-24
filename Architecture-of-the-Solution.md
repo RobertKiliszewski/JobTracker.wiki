@@ -63,9 +63,9 @@ This is the first page when the user opens up the app. It asks the user for a us
 ***
  
 Registration:          
-![Register](https://cloud.githubusercontent.com/assets/15819582/25305459/3e512176-2773-11e7-9a02-96be064efe2b.png)]
-Here the user is asked to enter a few things, Workplace, Username, Password, Name and Surname. If they enter the same username as someone else's then they will be told username already in use and they should use another username.     
-![UsernameinUse](https://cloud.githubusercontent.com/assets/15819582/25305739/a67b9308-2778-11e7-8f30-6a85edbb1c1b.png)
+![Register](https://cloud.githubusercontent.com/assets/15819582/25305459/3e512176-2773-11e7-9a02-96be064efe2b.png)]           
+Here the user is asked to enter a few things, Workplace, Username, Password, Name and Surname. If they enter the same username as someone else's then they will be told username already in use and they should use another username.         
+![UsernameinUse](https://cloud.githubusercontent.com/assets/15819582/25305739/a67b9308-2778-11e7-8f30-6a85edbb1c1b.png)              
  
 ***
     

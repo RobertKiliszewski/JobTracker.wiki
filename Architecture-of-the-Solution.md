@@ -71,12 +71,13 @@ Here the user is asked to enter a few things, Workplace, Username, Password, Nam
     
 MainPage:             
 ![MainPage](https://cloud.githubusercontent.com/assets/15819582/25305458/3e4fea86-2773-11e7-9f79-729f0fa91524.png)      
-After creating the user and a successful login the user gets moved to the main page. In here the use is presented with all the values they must enter in order to get their calculations.
+After creating the user and a successful login the user gets moved to the main page. In here the user is presented with all the values they must enter in order to get their calculations. In order to get their income they must enter all data and click the After Tax button which then saves the data into the database and can be retrieved at any time.
   
 ***
           
 Daily Calculator:        
-![DailyCalc](https://cloud.githubusercontent.com/assets/15819582/25305461/3e5290b0-2773-11e7-81a7-b8a550e9d99d.png)
+![DailyCalc](https://cloud.githubusercontent.com/assets/15819582/25305461/3e5290b0-2773-11e7-81a7-b8a550e9d99d.png)       
+In Daily Calculator the user can calculate the amount they earned in a specific day without tax deduction, but there is an option for a break during their work and if they got paid for that break or not.
 
 ***
 

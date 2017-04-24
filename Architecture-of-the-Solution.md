@@ -11,10 +11,10 @@ The Earnings Table has the users input saved as Week Number and amount earned. W
 ## Hours
 Hours is a table used for the users daily earnings calculator where they can check how much they have earned in a day of work without tax.
 
-create database myDB;
-
-use myDB;
-
+`create database myDB;`          
+              
+`use myDB;`       
+          
 `CREATE TABLE Users (`       
 	`id INT NOT NULL AUTO_INCREMENT,`                      
 	`work_place varchar(128) NOT NULL,`       

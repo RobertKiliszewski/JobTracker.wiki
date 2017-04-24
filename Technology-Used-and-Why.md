@@ -9,7 +9,7 @@ Java being a powerful and versatile language(event  though its been one of the e
 
 # MySQL
 
-MySQL being the second popular database right after oracle is a very powerful database being capable of storing insane amounts of data ad being a very easy database to use as their queries are very easy to learn and implement into any project.
+[MySQL](https://www.mysql.com/)being the second popular database right after oracle is a very powerful database being capable of storing insane amounts of data ad being a very easy database to use as their queries are very easy to learn and implement into any project.
 
 The major disadvantage of using MySQL is that it is a very heavy database and it is outclassed by many other databases which are way lighter and do the same job as MySQL.
 

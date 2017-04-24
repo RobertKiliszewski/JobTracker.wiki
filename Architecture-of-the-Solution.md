@@ -11,6 +11,8 @@ The Earnings Table has the users input saved as Week Number and amount earned. W
 ## Hours
 Hours is a table used for the users daily earnings calculator where they can check how much they have earned in a day of work without tax.
 
+![DB](https://cloud.githubusercontent.com/assets/15819582/25343606/78f1401e-2907-11e7-957e-d4e3068e3792.png)
+
 `create database myDB;`          
               
 `use myDB;`       

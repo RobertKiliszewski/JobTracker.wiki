@@ -77,7 +77,7 @@ After creating the user and a successful login the user gets moved to the main p
           
 Daily Calculator:        
 ![DailyCalc](https://cloud.githubusercontent.com/assets/15819582/25305461/3e5290b0-2773-11e7-81a7-b8a550e9d99d.png)       
-In Daily Calculator the user can calculate the amount they earned in a specific day without tax deduction, but there is an option for a break during their work and if they got paid for that break or not.
+In Daily Calculator the user can calculate the amount they earned in a specific day without tax deduction, but there is an option for a break during their work and if they got paid for that break or not. This data is also saved to the DB and the user can retrieve it at any time they would like.
 
 ***
 

@@ -1,1 +1,15 @@
-a
+# Overview
+The project has been written mainly in Java and some parts are written in MySQL to execute queries regarding adding to the database as well as the database has been written and designed in MySQL.
+
+# Java
+The reason for using Java is because Java is a powerful language and is one of the most popular ones too according to [Tiobe](https://www.tiobe.com/tiobe-index/).
+
+Java being a powerful and versatile language(event  though its been one of the earliest languages made) made it nice and smooth to develop, as well as having many online Docs helped me out immensely as well as getting help online from other java programmers who had issues with their code.
+
+# MySQL
+MySQL being the second popular database right after oracle is a very powerful database being capable of storing insane amounts of data ad being a very easy database to use as their queries are very easy to learn and implement into any project.
+
+The major disadvantage of using MySQL is that it is a very heavy database and it is outclassed by many other databases which are way lighter and do the same job as MySQL.
+
+# Eclipse 
+The entire project has been developed in Eclipse Neon. Eclipse being an integrated development environment (IDE) written fully in java and being used mostly to develop java applications it also allows develop apps in other languages such as Ada, ABAP, C, C++, COBOL, D, Fortran, Haskell, JavaScript, Julia,[7] Lasso, Lua, NATURAL, Perl, PHP, Prolog, Python, R, Ruby (including Ruby on Rails framework), Rust, Scala, Clojure, Groovy, Scheme, and Erlang

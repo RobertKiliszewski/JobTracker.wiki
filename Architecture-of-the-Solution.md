@@ -11,7 +11,7 @@ The Earnings Table has the users input saved as Week Number and amount earned. W
 ## Hours
 Hours is a table used for the users daily earnings calculator where they can check how much they have earned in a day of work without tax.
 
-`create database myDB;
+``create database myDB;
 
 use myDB;
 
@@ -46,7 +46,3 @@ CREATE TABLE Hours (
 
 ALTER TABLE Earnings ADD CONSTRAINT Shifts_fk0 FOREIGN KEY (user_ID) REFERENCES Users(id);
 ALTER TABLE Hours ADD CONSTRAINT Hours_fk1 FOREIGN KEY (user_ID) REFERENCES Users(id);
-`
-
-
-

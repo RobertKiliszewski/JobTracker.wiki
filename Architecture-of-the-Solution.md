@@ -54,12 +54,21 @@ In the app there are 4 pages, Login, Register, Main Page and Day Calculator.
 
 Login screen allows the user to log in and create a user if they haven't done so, then the main page allows the user to do their weekly earnings along with a calculator to convert minutes to a decimal and finally the daily calculator allows the user to get daily income.
 
+***
+
 Login Page:            
 ![Login](https://cloud.githubusercontent.com/assets/15819582/25305460/3e5149e4-2773-11e7-9deb-c2ea1db4a050.png)  
-             
+This is the first page when the user opens up the app. It asks the user for a username and a password in order to access the application. If the user doesn't enter any data then there will be a message saying the fields are empty and if they enter the wrong username or password then they will be prompted with wrong credentials message so they will need to register in order to log in.
+      
+***
+ 
 Registration:          
-![Register](https://cloud.githubusercontent.com/assets/15819582/25305459/3e512176-2773-11e7-9a02-96be064efe2b.png)
-            
+![Register](https://cloud.githubusercontent.com/assets/15819582/25305459/3e512176-2773-11e7-9a02-96be064efe2b.png)]
+Here the user is asked to enter a few things, Workplace, Username, Password, Name and Surname. If they enter the same username as someone else's then they will be told username already in use and they should use another username.     
+
+ 
+***
+    
 MainPage:             
 ![MainPage](https://cloud.githubusercontent.com/assets/15819582/25305458/3e4fea86-2773-11e7-9f79-729f0fa91524.png)             
             

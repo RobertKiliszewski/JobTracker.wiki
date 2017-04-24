@@ -47,3 +47,9 @@ Hours is a table used for the users daily earnings calculator where they can che
        
 `ALTER TABLE Earnings ADD CONSTRAINT Shifts_fk0 FOREIGN KEY (user_ID) REFERENCES Users(id);`       
 `ALTER TABLE Hours ADD CONSTRAINT Hours_fk1 FOREIGN KEY (user_ID) REFERENCES Users(id);`
+             
+# Java 
+
+In the app there are 4 pages, Login, Register, Main Page and Day Calculator.
+
+Login screen allows the user to log in and create a user if they haven't done so, then the main page allows the user to do their weekly earnings along with a calculator to convert minutes to a decimal and finally the daily calculator allows the user to get daily income.

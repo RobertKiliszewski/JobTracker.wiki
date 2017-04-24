@@ -53,3 +53,15 @@ Hours is a table used for the users daily earnings calculator where they can che
 In the app there are 4 pages, Login, Register, Main Page and Day Calculator.
 
 Login screen allows the user to log in and create a user if they haven't done so, then the main page allows the user to do their weekly earnings along with a calculator to convert minutes to a decimal and finally the daily calculator allows the user to get daily income.
+
+Login Page:            
+![Login](https://cloud.githubusercontent.com/assets/15819582/25305460/3e5149e4-2773-11e7-9deb-c2ea1db4a050.png)  
+             
+Registration:          
+![Register](https://cloud.githubusercontent.com/assets/15819582/25305459/3e512176-2773-11e7-9a02-96be064efe2b.png)
+            
+MainPage:             
+![MainPage](https://cloud.githubusercontent.com/assets/15819582/25305458/3e4fea86-2773-11e7-9f79-729f0fa91524.png)             
+            
+Daily Calculator:        
+![DailyCalc](https://cloud.githubusercontent.com/assets/15819582/25305461/3e5290b0-2773-11e7-81a7-b8a550e9d99d.png)

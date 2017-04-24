@@ -70,7 +70,13 @@ Here the user is asked to enter a few things, Workplace, Username, Password, Nam
 ***
     
 MainPage:             
-![MainPage](https://cloud.githubusercontent.com/assets/15819582/25305458/3e4fea86-2773-11e7-9f79-729f0fa91524.png)             
-            
+![MainPage](https://cloud.githubusercontent.com/assets/15819582/25305458/3e4fea86-2773-11e7-9f79-729f0fa91524.png) 
+
+  
+***
+          
 Daily Calculator:        
 ![DailyCalc](https://cloud.githubusercontent.com/assets/15819582/25305461/3e5290b0-2773-11e7-81a7-b8a550e9d99d.png)
+
+***
+

@@ -20,6 +20,21 @@ When in that folder then the user can import a database into MySQL to use with t
 
 >mysql -u root -p <"path of .sql file" 
 
+To use the imported database the user must turn on Wamp64 and go into MySQL console there they can type in:
+
+>use databasename;
+
+Once the Database is created the user then can use different commands in order to view tables and display data:      
+      
+To show all tables in DB          
+>show tables;         
+         
+To show all data in a table              
+>select * from tablename;           
+                
+To show data type in a table           
+>describe tablename;            
+
 
 
 # Eclipse 

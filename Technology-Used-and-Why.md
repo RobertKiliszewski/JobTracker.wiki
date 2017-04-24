@@ -13,6 +13,15 @@ Java being a powerful and versatile language(event  though its been one of the e
 
 The major disadvantage of using MySQL is that it is a very heavy database and it is outclassed by many other databases which are way lighter and do the same job as MySQL.
 
+In order to use MySQL the user needs to install wamp64 on their machine. After doing so they must set their CMD path to MySQL's bin location using the following command:
+>cd C:/Wamp64/bin/mysql/mysql5.7.14//bin
+
+When in that folder then the user can import a database into MySQL to use with the following command: 
+
+>mysql -u root -p <"path of .sql file" 
+
+
+
 # Eclipse 
 
 The entire project has been developed in [Eclipse](https://eclipse.org/) Neon. Eclipse being an integrated development environment (IDE) written fully in java and being used mostly to develop java applications it also allows develop apps in other languages such as Ada, ABAP, C, C++, COBOL, D, Fortran, Haskell, JavaScript, Julia, Lasso, Lua, NATURAL, Perl, PHP, Prolog, Python, R, Ruby (including Ruby on Rails framework), Rust, Scala, Clojure, Groovy, Scheme, and Erlang.

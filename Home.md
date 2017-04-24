@@ -1,4 +1,4 @@
-1. [Technologies](https://github.com/RobertKiliszewski/JobTracker/wiki/Technologies)
+1. [Technology Used and Why](https://github.com/RobertKiliszewski/JobTracker/wiki/Technologies)
 1. [Database](https://github.com/RobertKiliszewski/JobTracker/wiki/Database)
 1. [Code](https://github.com/RobertKiliszewski/JobTracker/wiki/Code)
 1. [Future Plan](https://github.com/RobertKiliszewski/JobTracker/wiki/Future-Plan)
